@@ -1,0 +1,31 @@
+# Model weights (large - see README for how to obtain them)
+weights/
+*.pt
+*.pth
+*.onnx
+*.safetensors
+
+# Generated output
+outputs/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Downloaded evaluation data
+data/
